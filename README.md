@@ -228,6 +228,15 @@ Tested on 25 December 2026.
 - **Only locally**, with 36 automated tests on Node.js 24: lost connections and repeated writes, a change that stops half way, a missing unique column, the cache or Catalyst being down, more than 300 flags, and the client while the service is down. The tests run the real `@zcatalyst` packages over HTTP against a small fake of the Catalyst API (`test/fake-catalyst.js`).
 - **Not tested:** a browser on an authorized domain, Production, and other data centres. A browser on a domain that is not authorized was blocked, and the client returned the default.
 
+## Related examples
+
+- [catalyst-api-keys](https://github.com/srinathpasupathi/catalyst-api-keys): add API keys and rate limits to an API
+- [catalyst-url-shortener](https://github.com/srinathpasupathi/catalyst-url-shortener): make short links and count clicks
+- [catalyst-audit-log](https://github.com/srinathpasupathi/catalyst-audit-log): record who did what, and notice later changes
+- [catalyst-calendar-feed](https://github.com/srinathpasupathi/catalyst-calendar-feed): publish events that people subscribe to in their calendar
+
+All examples, sorted by what you want to build: [catalyst-examples](https://github.com/srinathpasupathi/catalyst-examples).
+
 ## License
 
 MIT
