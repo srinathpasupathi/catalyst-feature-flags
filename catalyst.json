@@ -1,0 +1,7 @@
+{
+  "functions": {
+    "targets": ["feature_flags"],
+    "ignore": [],
+    "source": "functions"
+  }
+}

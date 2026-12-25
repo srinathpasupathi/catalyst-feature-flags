@@ -1,0 +1,12 @@
+{
+  "name": "catalyst-feature-flags",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "setup": "npm ci --prefix functions/feature_flags",
+    "test": "node --test test/*.test.js",
+    "new-key": "node scripts/new-key.js"
+  }
+}

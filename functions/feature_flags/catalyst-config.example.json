@@ -1,0 +1,13 @@
+{
+  "deployment": {
+    "name": "feature_flags",
+    "stack": "node24",
+    "type": "advancedio",
+    "env_variables": {
+      "ADMIN_KEY_HASHES": "yourname:replace-with-sha256-of-the-admin-key",
+      "CLIENT_KEY_HASHES": "web:replace-with-sha256-of-the-client-key",
+      "FLAG_MAX_AGE_SECONDS": "30"
+    }
+  },
+  "execution": { "main": "index.js" }
+}
