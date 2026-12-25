@@ -1,8 +1,10 @@
 # Feature flags on Catalyst by Zoho
 
-A small feature flag service that runs as one serverless function on [Catalyst by Zoho](https://catalyst.zoho.com/): switch features on and off, roll them out to a percentage of users, or target users by attributes, without a new deployment.
+A small feature flag service that runs as one function on [Catalyst by Zoho](https://catalyst.zoho.com/): switch features on and off, roll them out to a percentage of users, or target users by attributes, without a new deployment.
 
 I work on Catalyst at Zoho. This is my own example, not an official Zoho product.
+
+**About Catalyst by Zoho:** it is an [agent-ready, full-stack cloud](https://catalyst.zoho.com/). One project brings front-end hosting, functions, app hosting, databases, file storage, sign-in, jobs, events and AI services. Coding agents can work with it through [agent skills](https://catalyst.zoho.com/catalyst-agent-skills.html), an [MCP server](https://docs.catalyst.zoho.com/en/ai-toolkit/catalyst-mcp-server/overview/) and a [CLI mode without prompts](https://docs.catalyst.zoho.com/en/ai-toolkit/ni-cli/motivation/).
 
 ## What it does
 
