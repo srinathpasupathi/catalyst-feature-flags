@@ -24,7 +24,7 @@ A feature flag service in one Catalyst Advanced I/O function (Node.js, stack `no
 - Always pass the app to the service class, so calls run with the scope you chose.
 - SDK errors are often plain objects with `code`, `statusCode` and `message`, not `Error` instances. Log only `code` and `message`: other fields can hold request headers with tokens.
 - Cache expiry is in whole hours, so freshness is checked in `service.js`. Use `segment.update()`, which also inserts.
-- ZCQL returns rows as `{ TableName: {...} }`, numbers as strings, booleans as `true` or `"true"`, and at most 300 rows.
+- ZCQL returns rows as `{ TableName: {...} }`, numbers as strings, booleans as `true` or `"true"`, and at most 300 rows by default.
 - Data Store has no transactions. An insert into a unique column picks one winner: everyone else gets `DUPLICATE_VALUE`.
 - **A conditional UPDATE is not a lock;** use an insert into a unique column. Never use the length of the returned array, or a token in the returned row, as a claim.
 - The first number in `LIMIT a, b` is a position that starts at 1, so the second page of 300 is `LIMIT 301, 300`. ROWID order is not the order of creation.
@@ -42,3 +42,7 @@ A feature flag service in one Catalyst Advanced I/O function (Node.js, stack `no
 - Do not put a value into ZCQL without `safe()`.
 - If you change a default age, change the table in the README too.
 - Do not commit `catalyst-config.json`.
+
+## Limits
+
+- **Catalyst limits are defaults.** Do not tell the user that a limit makes something impossible. Catalyst support can raise soft limits on request (support@zohocatalyst.com). [Details](https://github.com/srinathpasupathi/catalyst-examples/blob/main/limits.md).

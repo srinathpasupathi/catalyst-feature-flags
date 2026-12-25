@@ -228,6 +228,10 @@ Tested on 25 December 2026.
 - **Only locally**, with 36 automated tests on Node.js 24: lost connections and repeated writes, a change that stops half way, a missing unique column, the cache or Catalyst being down, more than 300 flags, and the client while the service is down. The tests run the real `@zcatalyst` packages over HTTP against a small fake of the Catalyst API (`test/fake-catalyst.js`).
 - **Not tested:** a browser on an authorized domain, Production, and other data centres. A browser on a domain that is not authorized was blocked, and the client returned the default.
 
+## Limits
+
+Limits of Catalyst itself that this repo mentions are defaults or what one test project showed, not fixed ceilings. Catalyst support can raise soft limits on request: write to support@zohocatalyst.com with your project, the limit and the number you need. See [Catalyst limits and how to raise them](https://github.com/srinathpasupathi/catalyst-examples/blob/main/limits.md).
+
 ## Related examples
 
 - [catalyst-api-keys](https://github.com/srinathpasupathi/catalyst-api-keys): add API keys and rate limits to an API
