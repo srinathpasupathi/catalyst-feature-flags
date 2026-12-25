@@ -61,7 +61,7 @@ You need Node.js 22 or later, a Catalyst project, and the Catalyst CLI (`npm ins
    npm test
    ```
 
-2. Link the folder to your project. Keep the existing `catalyst.json` if it asks.
+2. Link the folder to your project. Check afterwards that the content of `catalyst.json` is unchanged. The project ID is in the [General settings](https://docs.catalyst.zoho.com/en/getting-started/set-up-a-catalyst-project/general-settings/) of your project, and the org ID is part of the [console URL](https://docs.catalyst.zoho.com/en/getting-started/catalyst-organizations/).
 
    ```bash
    catalyst init --org YOUR_ORG_ID -p YOUR_PROJECT_ID -ni
